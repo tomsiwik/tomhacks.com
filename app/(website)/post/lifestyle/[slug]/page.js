@@ -1,0 +1,21 @@
+import PostPage from "./lifestyle";
+
+import { getAllPostsSlugs, getPostBySlug } from "@/lib/sanity/client";
+
+export async function generateStaticParams() {
+  return await getAllPostsSlugs();
+}
+
+export async function generateMetadata(props) {
+  const params = await props.params;
+  const post = await getPostBySlug(params.slug);
+  return { title: post.title };
+}
+
+export default async function PostDefault(props) {
+  const params = await props.params;
+  const post = await getPostBySlug(params.slug);
+  return <PostPage post={post} />;
+}
+
+// export const revalidate = 60;
