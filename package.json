@@ -29,7 +29,7 @@
     "clsx": "^2.1.1",
     "date-fns": "^3.6.0",
     "get-video-id": "^3.7.0",
-    "next": "15.1.7",
+    "next": "15.1.11",
     "next-sanity": "^9.8.59",
     "next-seo": "^6.6.0",
     "next-sitemap": "^4.2.3",
